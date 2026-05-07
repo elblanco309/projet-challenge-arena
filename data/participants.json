@@ -1,0 +1,17 @@
+[
+  {
+    "id": "cc1e354d-e202-4474-9c6b-93d916e00a2d",
+    "name": "Alice",
+    "points": 40
+  },
+  {
+    "id": "c8dfcab3-8a0f-4de8-9cd3-608128413e74",
+    "name": "Bob",
+    "points": 90
+  },
+  {
+    "id": "d487f1f7-4327-49e7-a7c3-196ef1170113",
+    "name": "Charlie",
+    "points": 50
+  }
+]
